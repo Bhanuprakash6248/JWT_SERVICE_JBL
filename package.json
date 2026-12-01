@@ -1,0 +1,17 @@
+{
+  "name": "vraylar-kore-jwt",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jose": "^6.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "serverless-http": "^4.0.0",
+    "uuid": "^14.0.1"
+  }
+}
